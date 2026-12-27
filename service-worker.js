@@ -1,4 +1,4 @@
-const CACHE = 'hoshi-puni-sand-v1';
+const CACHE = 'hoshi-puni-sand-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 self.addEventListener('install', (e) => {
